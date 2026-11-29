@@ -1,35 +1,28 @@
-### Hi, I'm Caio Henrique 👋
+<div align="center">
 
-Software engineer at [Celcoin](https://www.celcoin.com.br/), where I build **backend services for credit and payments**, mostly in Go, Java and TypeScript on AWS.
+<h1>Hi, I'm Caio Henrique 👋</h1>
 
-Outside work I make small tools that fix things that annoy me, usually on Linux: running Codex with two accounts at once, or getting Windows-style accents to work on Omarchy.
+<p><b>Software Engineer at <a href="https://www.celcoin.com.br/">Celcoin</a></b> · backend for credit & payments</p>
 
-An interesting fact about me: I've overcome two cancers.
+<a href="https://caiohenrique.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0e75b6?style=for-the-badge&logo=astro&logoColor=white" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/caiohenrqq"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:caiohenrqq.profissional@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
-#### Featured
+</div>
 
-- **[codex-account](https://github.com/caiohenrqq/codex-account):** run OpenAI Codex CLI with several ChatGPT accounts at the same time, sharing one history.
-- **[windows-us-international-for-linux](https://github.com/caiohenrqq/windows-us-international-for-linux):** Windows-style US-International typing for Omarchy, with Fcitx5 and XKB.
-- **[lumi-energy-bill-extractor](https://github.com/caiohenrqq/lumi-energy-bill-extractor):** electricity bill PDFs in, validated data and dashboards out, extracted by an LLM.
-- **[whoami](https://github.com/caiohenrqq/whoami):** my bilingual portfolio, built with Astro.
+<br />
 
-#### Stack
+- 🏦 I build **backend services for credit and payments**, mostly in Go, Java and TypeScript on AWS.
+- 🐧 On the side, I make small **Linux and developer tools**, like [codex-account](https://github.com/caiohenrqq/codex-account) and [windows-us-international-for-linux](https://github.com/caiohenrqq/windows-us-international-for-linux).
+- 📄 My CV: [English](https://caiohenrique.vercel.app/cv/Caio_Henrique_Software_Engineer.pdf) · [Português](https://caiohenrique.vercel.app/cv/Caio_Henrique_Engenheiro_de_Software.pdf)
+- ⚡ An interesting fact about me: I've overcome two cancers.
 
-<p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original-wordmark.svg" alt="Go" title="Go" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="Rust" title="Rust" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" title="NestJS" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" title="Redis" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="40" height="40" />
-</p>
+<br />
 
-#### Find me
+<div align="center">
 
-[Portfolio](https://caiohenrique.vercel.app) · [LinkedIn](https://linkedin.com/in/caiohenrqq) · CV: [English](https://caiohenrique.vercel.app/cv/Caio_Henrique_Software_Engineer.pdf), [Português](https://caiohenrique.vercel.app/cv/Caio_Henrique_Engenheiro_de_Software.pdf) · caiohenrqq.profissional@gmail.com
+<h3>Languages and Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=go,java,ts,rust,spring,nestjs,postgres,redis,aws,terraform,docker,react,linux&perline=13" alt="Go, Java, TypeScript, Rust, Spring, NestJS, PostgreSQL, Redis, AWS, Terraform, Docker, React, Linux" />
+
+</div>
